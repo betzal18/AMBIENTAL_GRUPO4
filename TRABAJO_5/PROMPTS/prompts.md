@@ -35,7 +35,7 @@ Durante noviembre de 2026 se empleó **Perplexity** como asistente técnico de a
 
 ---
 
-## 3. Validación Humana y Decisiones Críticas del Equipo
+## 3. Decisiones del Equipo
 * **Contraste con fuentes oficiales:** El equipo verificó cada registro frente a los reportes institucionales del MINAM–PNCBMCC y comprobó la vigencia de todos los enlaces y DOI.
 * **Integridad de datos (Discrepancia 2020):** Se decidió conservar la diferencia de `-1 ha` entre la suma departamental (`203,271 ha`) y el total nacional (`203,272 ha`) de 2020, documentándola como incidencia en lugar de alterarla.
 * **Rigor ambiental:** Se descartó realizar conversiones aproximadas a emisiones o créditos de carbono al no contar con factores de emisión locales ni estratificación de biomasa.
